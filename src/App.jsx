@@ -1,10 +1,14 @@
 import "./App.css";
 import LoginPage from "./pages/loginPage";
+import { RouterProvider } from "react-router-dom";
+import { router } from "./routes/router";
 
 function App() {
   return (
     <div>
-      <LoginPage />
+      <RouterProvider router={router}>
+        <LoginPage />
+      </RouterProvider>
     </div>
   );
 }
