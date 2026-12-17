@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useAuth } from "../context/authContext";
 import BarTask from "../component/TaskBar";
 
-const API_URL = `${import.meta.env.VITE_API_URL}`;
+const API_URL = `${import.meta.env.API_URL}`;
 
 // colors per priority: badge style + left border of the card
 const priorityStyles = {
