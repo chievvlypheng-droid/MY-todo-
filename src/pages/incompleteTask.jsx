@@ -2,7 +2,7 @@ import { useAuth } from "../context/authContext";
 import { useEffect, useState } from "react";
 import HeaderComponent from "../component/headerComponent";
 
-const API_URL = `${import.meta.env.API_URL}`;
+const API_URL = `${import.meta.env.VITE_API_URL}`;
 
 function IncompleteTask() {
   const { accessToken } = useAuth();

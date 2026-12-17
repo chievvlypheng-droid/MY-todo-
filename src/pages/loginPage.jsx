@@ -18,7 +18,9 @@ export default function LoginPage() {
 
   // Google login: send the browser to the backend, Passport takes over
   const handleGoogleLogin = () => {
-    window.location.href = `${import.meta.env.API_URL}/auth/google`;
+    console.log(import.meta.env.VITE_API_URL);
+
+    window.location.href = `${import.meta.env.VITE_API_URL}/auth/google`;
   };
 
   return (
